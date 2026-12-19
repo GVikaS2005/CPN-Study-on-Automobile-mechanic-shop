@@ -1,0 +1,17 @@
+# CPN Tools temporary & backup files
+*.cpn~
+*.cpn.bak
+*.log
+*.tmp
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python / R / Excel temp files
+~$*.xlsx
+__pycache__/
+*.pyc
